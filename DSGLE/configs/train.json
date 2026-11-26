@@ -1,0 +1,18 @@
+{
+  "data_root": "data",
+  "checkpoint_dir": "checkpoints/train",
+  "device": "cuda",
+  "epochs": 500,
+  "batch_size": 1,
+  "lr": 0.00005,
+  "early_stopping_patience": 10,
+  "evolve_steps": 3,
+  "latent_dim": 39,
+  "loss_alpha": 0.8,
+  "target_ssim": 0.95,
+  "target_psnr": 34.0,
+  "num_workers": 2,
+  "resume": true,
+  "use_amp": false,
+  "seed": null
+}

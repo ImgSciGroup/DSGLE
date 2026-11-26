@@ -1,0 +1,22 @@
+[build-system]
+requires = ["setuptools>=61", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "dsgle"
+version = "0.1.0"
+description = "Optical/SAR cloud removal with time-modulated latent evolution"
+readme = "README.md"
+requires-python = ">=3.10,<3.12"
+dynamic = ["dependencies"]
+
+[tool.setuptools.dynamic]
+dependencies = {file = ["requirements.txt"]}
+
+[tool.setuptools.packages.find]
+where = ["."]
+include = ["dsgle*"]
+
+[tool.yapf]
+based_on_style = "pep8"
+column_limit = 100

@@ -1,0 +1,7 @@
+{
+  "data_root": "data/test",
+  "checkpoint": "checkpoints/train",
+  "output_dir": "outputs/test",
+  "device": "cuda",
+  "allow_partial_checkpoint": false
+}
